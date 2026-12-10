@@ -1,0 +1,23 @@
+# Downloaded dependencies, builds, and release archives
+/.deps/
+/out/
+/dist/
+*.obj
+*.exe
+*.dll
+*.exp
+*.lib
+*.pdb
+*.ilk
+
+# Machine-specific install overrides and per-user diagnostics
+/DCS_ROOT.txt
+PicoDcsPointer-calibration.txt*
+*.log
+*.dmp
+
+# Local IDE and Explorer files
+/.vs/
+*.user
+Desktop.ini
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "file_format_version": "1.0.0",
+  "api_layer": {
+    "name": "XR_APILAYER_PICO_DCS_pointer",
+    "library_path": ".\\PicoDcsPointer-v6.dll",
+    "api_version": "1.0",
+    "implementation_version": "6",
+    "description": "PICO eye-gaze mouse pointer for DCS World",
+    "disable_environment": "PICO_DCS_POINTER_DISABLE_IMPLICIT"
+  }
+}
